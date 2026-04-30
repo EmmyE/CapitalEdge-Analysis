@@ -21,7 +21,7 @@ DB_PORT = os.getenv('DB_PORT')
 # Database Config
 DB_URL = f"postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
 
-# Extraction
+# Extraction of raw data to Bronze Layer
 def extract_all():
     """Extracts raw JSON for all symbols to the Bronze Layer."""
     symbols = ['IBM', 'AAPL', 'MSFT', 'JPM', 'TSLA']
