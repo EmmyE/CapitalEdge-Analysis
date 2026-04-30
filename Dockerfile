@@ -1,5 +1,5 @@
 # 1. Use the official image (Handles Sentinel and Pathing automatically)
-FROM apache/airflow:2.10.2-python3.11
+FROM apache/airflow:2.7.1-python3.11
 
 # 2. Set root to install system drivers for Postgres
 USER root

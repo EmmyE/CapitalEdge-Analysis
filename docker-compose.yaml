@@ -15,6 +15,7 @@ services:
 
   pipeline:
     build: .
+    image: apache/airflow:2.7.1-python3.11
     container_name: capitaledge_pipeline
     depends_on:
       - db
@@ -24,10 +25,10 @@ services:
     env_file:
       - .env
     volumes:
-      - ./dags:/app/airflow/dags
-      - ./bronze_layer:/app/bronze_layer
-      - ./silver_layer:/app/silver_layer
-      - ./Gold_Layer:/app/Gold_Layer
+      - ./dags:/opt/airflow/dags
+      - ./bronze_layer:/opt/airflow/bronze_layer
+      - ./silver_layer:/opt/airflow/silver_layer
+      - ./Gold_Layer:/opt/airflow/Gold_Layer
 
 volumes:
   postgres_data:
