@@ -1,0 +1,9 @@
+typing-extensions>=4.8.0
+requests
+pandas
+python-dotenv
+sqlalchemy
+psycopg2-binary
+apache-airflow-providers-postgres
+apache-airflow-providers-common-sql
+apache-airflow-providers-standard
